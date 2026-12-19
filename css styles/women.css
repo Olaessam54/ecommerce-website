@@ -1,0 +1,119 @@
+/* :firstsection */
+section.first img{
+    object-fit: cover;
+    width: 100%;
+    
+}
+
+section.first p{
+   margin: 0;
+   color: #757575;
+    
+}
+
+section.first h5{
+   margin-top: 10px;
+   color: #9E3500;
+   font-size: 18px;
+    
+}
+
+div.summersale h3{
+font-size: 40px;
+text-transform: uppercase;
+font-weight: 700;
+}
+
+div.summersale p{
+    font-size: 12px;
+    color: black;
+}
+div.summersale h5{
+    color: black;
+}
+
+/* secondsec */
+.secondsec div.enjoyshopping{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.secondsec div.enjoyshopping h1{
+    align-items: center;
+    position: absolute;
+    color: white;
+    bottom: 300px;
+    font-size: 60px;
+    font-weight: 700;
+}
+.secondsec div.enjoyshopping p{
+    align-items: center;
+   margin-top: 40px;
+   margin-bottom: 20px;
+}
+.secondsec div.enjoyshopping button{
+    padding: 10px 22px;
+    border-radius:30px ;
+    text-transform: uppercase;
+    font-weight: 400;
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+.secondsec div.enjoyshopping button:hover{
+   
+    background-color:white;
+    color:black;
+    border: 1px solid black;
+
+}
+
+/* thirdsection */
+
+.womeshoes div.rel{
+    position: relative;
+}
+.womeshoes div.subtitle{
+    position:absolute;
+    bottom: 60px;
+    left: 20px;
+    z-index: 99;
+}
+
+div.subtitle p{
+    color: black;
+    font-weight: 500;
+}
+
+div.subtitle button{
+   background-color: black;
+   color: white;
+   border: none;
+   border-radius: 30px;
+   padding:10px 30px ;
+}
+div.subtitle button:hover{
+   background-color: white;
+   color:black;
+   border: 1px solid black;
+  
+}
+@media (min-width: 768px) {
+
+    .womeshoes div.subtitle{
+    position:absolute;
+    bottom: 30px;
+    left: 10px;
+    z-index: 99;
+}
+div.subtitle p{
+    color: black;
+    font-weight:300;
+}
+.secondsec img{
+    height: 400px;
+}
+}

@@ -1,0 +1,128 @@
+.firstsec div.maindiv{
+    position: relative;
+}
+
+.firstsec div.maindiv div.summersale{
+    position: absolute;
+    top: 80px;
+}
+
+.firstsec div.maindiv div.summersale h3{
+    font-size: 50px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+.firstsec div.maindiv p{
+    text-align: center;
+    font-weight: 400;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.firstsec div.maindiv button{
+   background-color: black;
+   color: white;
+   border-radius: 30px;
+   padding: 10px 20px;
+   border: 1px solid black;
+   text-transform: capitalize;
+}
+.firstsec div.maindiv button:hover{
+    background-color: white;
+    color: black;
+    font-weight: 400;
+}
+
+.mendress div.column{
+    position: relative;
+}
+
+.mendress div.column button{
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+}
+
+.mendress div.column button:hover{
+    background-color: white;
+    color: black;
+}
+
+/* menshoes */
+.menshoes div.maindiv{
+    position: relative;
+}
+.menshoes div.subdiv{
+    position:absolute;
+    bottom: 70px;
+    left: 30px;
+}
+.menshoes div.subdiv p{
+    font-weight: 500;
+    font-size: 18px;
+}
+.menshoes div.subdiv button{
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: 400;
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+}
+.menshoes div.subdiv button:hover{
+    background-color: white;
+    color: black;
+}
+div.sHOESsample h5{
+    color: brown;
+    font-size: 18px;
+}
+
+
+/* enjoysummersale */
+.enjoysummersale div.main{
+    position: relative;
+}
+.enjoysummersale div.sub{
+    position: absolute;
+    bottom: 100px;
+    display: flex;
+    justify-content:space-between ;
+}
+.enjoysummersale div.btnn{
+    position: absolute;
+    bottom: 100px;
+ right: 100px;
+}
+.enjoysummersale div.sub h3{ font-weight: 500;
+font-size: 50px;
+text-transform: uppercase;
+
+}
+
+
+.enjoysummersale div.btnn button{
+    margin-right: auto;
+    border-radius: 30px;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    font-weight: 500;
+    text-transform: uppercase;
+    border: 1px solid black;
+}
+.enjoysummersale div.btnn button:hover{
+    background-color: white;
+    color: black;
+}
+
+@media (max-width: 768px) {
+.enjoysummersale div.btnn{
+    position: absolute;
+    bottom: 50px;
+ 
+}}

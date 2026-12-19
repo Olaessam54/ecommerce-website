@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <!-- bootsrap css -->
+    <link rel="stylesheet"   href="./bootstrap/css/bootstrap.css">
+    <!-- customize css  -->
+     <link rel="stylesheet" href="./css styles/style.css">
+     <!-- icons -->
+     <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="container  d-flex justify-content-between align-items-center p-3">
+        <!-- logo -->
+    <div class="log postion-relative">
+    
+<img src="./images/logo.png" alt="logo" class="log">
+<img src="./images/DESIGN STUDIO OF (1).png" alt="design" class="postion-absolute design">
+
+    </div>
+    <!-- links -->
+    <div class="links d-none d-md-flex">
+     <ul class="d-flex gap-3 ">
+        <li><a href="./men.html">men</a></li>
+        <li><a href="./women.html">women</a></li>
+        <li><a href="./kids.html">kids</a></li>
+        <li><a href="./customise.html">customise</a></li>
+        <li><a href="./sale.html">sale</a></li>
+     </ul>
+    </div>
+    <!-- search -->
+    <div class="searchandcart d-none d-md-flex gap-2">
+    <div class="search d-flex align-items-center justify-content-center gap-2">
+        
+  <i class="ri-search-line"></i>
+<h6>search</h6>
+
+    </div>
+    <div class="favourit">
+     <i class="ri-heart-3-line"></i>
+
+    </div>
+    <div class="cart postion-relative">
+ <i class="ri-shopping-cart-2-line cartic"></i>
+ <span class="cart-item-count">0</span>
+
+    </div>
+    
+    </div>
+
+    <!-- menu -->
+     <div class="menu d-flex d-md-none">
+      <i class="ri-menu-line menuicon"></i>
+
+     </div>
+
+    
+    </nav>
+     <!-- menulist  -->
+     <div class="menulist bg-black d-md-none">
+         <div class="cancel">
+         <i class="ri-close-fill closemenue"></i>
+
+    </div>
+  <div class="searchandcart d-flex gap-2 mt-3">
+    <div class="search d-flex align-items-center justify-content-center gap-2" >
+        
+  <i class="ri-search-line"></i>
+<h6>search</h6>
+
+    </div>
+    <div class="favourit">
+     <i class="ri-heart-3-line"></i>
+
+    </div>
+    <div class="cart">
+<i class="ri-shopping-cart-2-line"></i>  
+
+    </div>
+    
+    </div>
+        
+        <div class="links d-flex flex-column">
+     <ul class="d-flex gap-2 flex-column">
+        <li><a href="./men.html">men</a></li>
+        <li><a href="./women.html">women</a></li>
+        <li><a href="./kids.html">kids</a></li>
+        <li><a href="./customise.html">customise</a></li>
+        <li><a href="./sale.html">sale</a></li>
+     </ul>
+    </div>
+   
+     </div>
+    <!-- cartbag -->
+     <div class="cartbag">
+        <h2 class="cartbag-title text-center ">your cart</h2>
+        <div class="cartbag-content">
+            <div class="cartbag-box d-flex">
+                <img src="./images/logo.png " class="cart-img">
+                <div class="cart-product-detail ">
+                     <h3 class="cart-product-title">bag</h3>
+                <span class="cart-product-price fw-1">$100</span>
+                <div class="cart-product-quantity">
+                    <button class="decrement">-</button>
+                    <span class="number">1</span>
+                    <button class="increment">+</button>
+                </div>
+                </div>
+               
+             <i class="ri-delete-bin-6-line remove-product"></i>
+            </div>
+        </div>
+        <div class="total">
+            <div class="total-title">Total</div>
+            <div class="total-price">$0</div>
+        </div>
+        <button class="bttn-buy">buy now</button>
+        <i class="ri-close-fill closecart"></i>
+     </div>
+     <!-- Save Up to 40% -->
+      <div class="sale d-flex flex-column justify-content-center align-items-center">
+        <h6 class="m-0">Save Up to 40%</h6>
+        <a  href="#" class="m-0 text-black">shop all our new featured</a>
+      </div>
+    <script type="module"  src="./js files/main.js"></script>
+</body>
+</html>

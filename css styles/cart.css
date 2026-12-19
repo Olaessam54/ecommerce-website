@@ -1,0 +1,30 @@
+.summary{
+    position: fixed;
+    right:100px;
+    height: 100vh;
+    padding: 10px;
+}
+
+.summary button{
+    background-color: black;
+    color: white;
+    padding:10px 15px;
+    border: transparent;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 30px;
+    width: 100%;
+    margin-top: 20px;
+
+}
+.summary button:hover{
+    background-color: gray;
+    color: black;
+}
+
+div.total{
+border-top: 1px solid #E5E5E5;
+border-bottom:1px solid #E5E5E5;
+padding-bottom: 10px;
+padding-top: 10px;
+}

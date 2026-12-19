@@ -1,0 +1,54 @@
+section.products div.prod{
+    position: relative;
+}
+section.products img{
+    object-fit: cover;
+    overflow: hidden;
+    cursor: pointer;
+}
+section.products h6{
+    color: #9E3500;
+}
+section.products div.addtocart{
+    padding: 10px;
+    width:90% ;
+    position: absolute;
+    bottom:78px;
+   opacity: 0;
+    background-color:rgba(0, 0, 0, 0.251);
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    color: #cccccc;
+
+}
+section.products div.addtocart:hover{
+    opacity: 100%;
+}
+
+div.list ul{
+    list-style: none;
+    padding: 0;
+}
+
+div.list ul a{
+    list-style: none;
+    padding: 0;
+    color: black;
+    text-decoration: none;
+}
+
+div.list p{
+    margin:10px;
+}
+
+div.gender,
+div.shopbyprice,
+div.kids{
+    border-top:2px solid #cccccc;
+    margin-bottom: 20px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
