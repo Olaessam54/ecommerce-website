@@ -13,7 +13,7 @@ function displayproducts() {
     productrow.innerHTML +=`
       <div class="col-12 col-md-4 prod">
         
-                <img src="${product.img}" class="w-100 proimage" data-index="${index}">
+                <img src="${product.img}" class="w-100 proimage" data-index="${index}" onerror="console.log('Image not found:', this.src)">
                 <h6>${product.title}</h6>
                 <p class="m-0 p-0">${product.name} </p>
                 <span>${product.price}</span>
