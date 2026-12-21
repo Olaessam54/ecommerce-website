@@ -101,7 +101,7 @@ div.subtitle button:hover{
    border: 1px solid black;
   
 }
-@media (min-width: 768px) {
+@media (max-width: 768px) {
 
     .womeshoes div.subtitle{
     position:absolute;
